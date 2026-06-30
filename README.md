@@ -24,7 +24,7 @@ Technologies Used
 
 Project Structure
 
-* Frontend built using modern web technologies
+* Frontend built using HTML, CSS, JavaScript, and Tailwind CSS
 * Backend powered by Flask
 * NLP-based text processing and summarization
 
